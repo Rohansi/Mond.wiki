@@ -7,6 +7,8 @@ Array values have the following methods defined.
 * [lastIndexOf](#lastindexof)
 * [remove](#remove)
 * [removeAt](#removeat)
+* [length](#length)
+* [getEnumerator](#getenumerator)
 
 The methods that return Array just return the array they acted on, not a new value. This enables calls to be chained like this: `[].add(1).add(2).add(3)`
 
@@ -49,3 +51,13 @@ Removes the first occurrence of the item from the array.
 `Array removeAt(Number index)`
 
 Removes the item at the given index from the array.
+
+### length
+`Number length()`
+
+Returns the number of items in the array.
+
+### getEnumerator
+`Object getEnumerator()`
+
+Returns an enumerator for iterating over values in the array.
