@@ -13,6 +13,7 @@ String values have the following methods defined.
 * [toLower](#tolower)
 * [trim](#trim)
 * [length](#length)
+* [getEnumerator](#getenumerator)
 
 ### charAt
 `String charAt(Number index)`
@@ -87,3 +88,8 @@ Returns a new string with leading and trailing whitespace characters removed.
 `Number length()`
 
 Returns the number of characters in the string.
+
+### getEnumerator
+`Object getEnumerator()`
+
+Returns an enumerator for iterating over characters in the string. Values will be returned as 1-length strings.
