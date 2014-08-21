@@ -19,6 +19,7 @@ for (var i = 0; i <= 5; i++) {
 ```
 
 ### switch
+The `break` statement can be used in branches to exit the switch statement.
 ```
 for (var i = 0; i <= 5; i++) {
     switch (i) {
