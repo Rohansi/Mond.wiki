@@ -3,6 +3,8 @@
 * [for](#for)
 * [foreach](#foreach)
 
+All loops support the `continue` and `break` statements. `continue` will skip to the next iteration while `break` will terminate the loop.
+
 ### while
 ```
 var i = 1;
