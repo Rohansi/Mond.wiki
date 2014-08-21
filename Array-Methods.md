@@ -1,4 +1,4 @@
-Array values have the following methods defined.
+`array` values have the following methods defined.
 * [add](#add)
 * [clear](#clear)
 * [contains](#contains)
@@ -10,54 +10,54 @@ Array values have the following methods defined.
 * [length](#length)
 * [getEnumerator](#getenumerator)
 
-The methods that return Array just return the array they acted on, not a new value. This enables calls to be chained like this: `[].add(1).add(2).add(3)`
+The methods that return `array` just return the value they acted on, not a new value. This enables calls to be chained like this: `[].add(1).add(2).add(3)`
 
 ### add
-`Array add(Any item)`
+`add(item): array`
 
 Adds item to the end of the array.
 
 ### clear
-`Array clear()`
+`clear(): array`
 
 Removes all items from the array.
 
 ### contains
-`Bool contains(Any item)`
+`contains(item): bool`
 
 Returns true if the array contains item.
 
 ### indexOf
-`Number indexOf(Any item)`
+`indexOf(item): number`
 
 Returns the index of the first occurrence of the item in the array, or -1 if it was not found.
 
 ### insert
-`Array insert(Number index, Any item)`
+`insert(index: number, item): array`
 
 Inserts the item into the array at the given index.
 
 ### lastIndexOf
-`Number lastIndexOf(Any item)`
+`lastIndexOf(item): number`
 
 Returns the index of the last occurrence of the item in the array, or -1 if it was not found.
 
 ### remove
-`Array remove(Any item)`
+`remove(item): array`
 
 Removes the first occurrence of the item from the array.
 
 ### removeAt
-`Array removeAt(Number index)`
+`removeAt(index: number): array`
 
 Removes the item at the given index from the array.
 
 ### length
-`Number length()`
+`length(): number`
 
 Returns the number of items in the array.
 
 ### getEnumerator
-`Object getEnumerator()`
+`getEnumerator(): object`
 
 Returns an enumerator for iterating over values in the array.
