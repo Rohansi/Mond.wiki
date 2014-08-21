@@ -5,7 +5,7 @@ You can determine the type of a value by calling `getType` on it. It will return
 | number    | 64-bit floating point value |
 | string    | text |
 | bool      | `true` or `false` |
-| object    | a container which maps values (keys) to other values |
+| object    | an associative array |
 | array     | an array of values |
 | null      | `null`, used to represent no value |
 | undefined | `undefined`, used to represent a missing property |
