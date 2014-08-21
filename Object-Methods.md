@@ -22,17 +22,17 @@ Removes all values from the object, including any user-defined `prototype` value
 ### containsKey
 `containsKey(key): bool`
 
-Returns true if the object contains the given key.
+Returns `true` if the object contains the given key.
 
 ### containsValue
 `containsValue(value): bool`
 
-Returns true if the object contains the given value.
+Returns `true` if the object contains the given value.
 
 ### remove
 `remove(key): object`
 
-Removes a key-value pair from the object.
+Removes a key from the object.
 
 ### length
 `length(): number`
