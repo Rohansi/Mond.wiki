@@ -5,15 +5,12 @@ Mond uses block-level lexical scoping for named functions and variables declared
 var a = 1;
 
 {
+    // curly braces create blocks
+
     var b = 2;
     print(b); // prints 2
 
     //var a = 5; // can't have an overlap, will error
-}
-
-{
-    var b = 3;
-    print(b); // prints 3
 }
 
 print(a); // prints 1
