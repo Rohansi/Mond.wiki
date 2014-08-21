@@ -1,5 +1,6 @@
 **Language Reference**
 * [[Syntax]]
+  * [[Operators]]
   * [[Conditionals]]
   * [[Loops]]
   * [[Functions]]
