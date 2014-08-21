@@ -7,7 +7,7 @@ seq oneToTen() {
 }
 ```
 
-Multiple values can be returned from sequences by executing `yield <value>`. The sequence can be terminated by executing `yield break`.
+Values can be returned from sequences with `yield <value>`. The sequence can be terminated with `yield break`.
 
 ### Consumption
 Sequences can be used with the [[<code>foreach</code> loop|Loops#foreach]] or by manually calling the functions sequences define. The following are equivalent:
