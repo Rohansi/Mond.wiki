@@ -1,3 +1,5 @@
+[[Home]]
+
 **Language Reference**
 * [[Syntax]]
   * [[Operators]]
@@ -11,4 +13,5 @@
   * [[Array|Array Methods]]
   * [[Object|Object Methods]]
 
-**[[Embedding]]**
+**Embedding**
+* [[Basic Usage]]
