@@ -1,5 +1,6 @@
 * [if](#if)
 * [switch](#switch)
+* [Ternary (<code>?:</code>)](#ternary)
 
 ### if
 ```
@@ -37,4 +38,20 @@ for (var i = 0; i <= 5; i++) {
             print('something else');
     }
 }
+```
+
+### Ternary
+The ternary operator (`?:`) is a conditional expression that is like an inline `if`..`else` block. The ternary  operator can be used like this:
+```
+var a = 5;
+var b = a >= 3 ? 10 : 0;
+```
+The same thing can be accomplished by doing this:
+```
+var a = 5;
+var b;
+if (a >= 3)
+    b = 10;
+else
+    b = 0;
 ```
