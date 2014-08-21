@@ -7,5 +7,6 @@
 * [[Loops]]
 * [[Functions]]
 * [[Sequences]]
+  * [[Comprehension|List Comprehensions]]
 
 **Embedding**
