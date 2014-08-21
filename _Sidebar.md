@@ -5,7 +5,7 @@
   * [[Functions]]
   * [[Sequences]]
   * [[List Comprehension]]
-* [[Values]]
+* [[Types]]
   * [[String|String Methods]]
   * [[Array|Array Methods]]
   * [[Object|Object Methods]]
