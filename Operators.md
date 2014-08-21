@@ -10,5 +10,5 @@ The following operators are available, in order of precedence:
 | Equality        | `==`, `!=`                                              |
 | Conditional And | `&&`                                                    |
 | Conditional Or  | <code>&#124;&#124;</code>                               |
-| Ternary         | `?:`                                                    |
+| Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
 | Assign          | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, <code>&#124;></code> |
