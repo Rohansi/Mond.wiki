@@ -1,5 +1,5 @@
 ### Scope
-Mond uses block-level lexical scoping for named functions and variables declared with `var`. Undefined variables  currently resolve to globals.
+Mond uses block-level lexical scoping for named functions and variables declared with `var`. Undefined variables can optionally implicitly resolve to a global.
 
 ```
 var a = 1;
@@ -17,5 +17,5 @@ var a = 1;
 }
 
 print(a); // prints 1
-print(b); // will read global
+//print(b); // undefined, will error
 ```
