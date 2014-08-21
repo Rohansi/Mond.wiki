@@ -10,7 +10,7 @@ seq oneToTen() {
 Multiple values can be returned from sequences by executing `yield <value>`. The sequence can be terminated by executing `yield break`.
 
 ### Consumption
-Sequences can be used with the [[foreach loop|Loops#foreach]] or by manually calling the functions sequences define. The following are equivalent:
+Sequences can be used with the [[<code>foreach</code> loop|Loops#foreach]] or by manually calling the functions sequences define. The following are equivalent:
 
 ```
 foreach (var i in oneToTen()) {
@@ -25,4 +25,14 @@ while (e.moveNext()) {
 
     print(i);
 }
+```
+
+### Pipelining
+Sequence operations can be combined by passing the result of one operation to another. Normally this would require expressions to be written like this:
+```
+toArray(where(range(0, 1000), fun (x) -> x % 5 == 0));
+```
+but that quickly turns messy. The pipeline operator (`|>`) fixes this. It takes the expression on the left and inserts it into the function call on the right, meaning we can do this instead:
+```
+range(0, 1000) |> where(fun (x) -> x % 5 == 0) |> toArray();
 ```
