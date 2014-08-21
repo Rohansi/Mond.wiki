@@ -2,7 +2,7 @@
 * [switch](#switch)
 
 ### if
-```javascript
+```
 for (var i = 0; i <= 5; i++) {
     if (i == 1) {
         print('one');
@@ -19,7 +19,7 @@ for (var i = 0; i <= 5; i++) {
 ```
 
 ### switch
-```javascript
+```
 for (var i = 0; i <= 5; i++) {
     switch (i) {
         case 1:
