@@ -11,4 +11,4 @@
   * [[Array|Array Methods]]
   * [[Object|Object Methods]]
 
-**Embedding**
+**[[Embedding]]**
