@@ -1,4 +1,4 @@
-The following operators are available in order of precedence:
+The following operators are available, in order of precedence:
 
 | Category        | Operators                              |
 | --------------- | -------------------------------------- |
