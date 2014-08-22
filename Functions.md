@@ -21,7 +21,7 @@ fun add(a, b) -> a + b;
 ```
 
 ### Argument Lists
-Sometimes you may want to create functions which accept a variable length of arguments. This can be done by prefixing the last argument with `...`. When the function is called, that argument will be an Array of the values after the normal arguments.
+Sometimes you may want to create functions which accept a variable length of arguments. This can be done by prefixing the last argument with `...`. When the function is called, that argument will be an `array` of the values after the normal arguments.
 ```
 fun add(a, b, ...nums) {
     var sum = a + b;
