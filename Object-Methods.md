@@ -3,11 +3,14 @@
 * [clear](#clear)
 * [containsKey](#containskey)
 * [containsValue](#containsvalue)
+* [get](#get)
 * [remove](#remove)
 * [length](#length)
 * [getEnumerator](#getenumerator)
 
-The methods that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
+**Note**: The methods that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
+
+**Note**: None of these methods take the `prototype` value into consideration.
 
 ### add
 `add(key, value): object`
@@ -28,6 +31,11 @@ Returns `true` if the object contains the given key.
 `containsValue(value): bool`
 
 Returns `true` if the object contains the given value.
+
+### get
+`get(key): any`
+
+Returns the value for the given key, or `undefined` if it was not found.
 
 ### remove
 `remove(key): object`
