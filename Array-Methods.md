@@ -10,7 +10,7 @@
 * [length](#length)
 * [getEnumerator](#getenumerator)
 
-The methods that return `array` just return the value they acted on, not a new value. This enables calls to be chained like this: `[].add(1).add(2).add(3)`
+**Note**: The methods that return `array` just return the value they acted on, not a new value. This enables calls to be chained like this: `[].add(1).add(2).add(3)`
 
 ### add
 `add(item): array`
