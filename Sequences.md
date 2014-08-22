@@ -1,4 +1,4 @@
-Sequences are defined like [[functions|Functions]] but they do not support the expression syntax (`fun (a, b) -> a + b`).
+Sequences (or [generators](http://en.wikipedia.org/wiki/Generator_(computer_programming))) are special functions that can return any number of results (even an infinite amount!) to the calling code. They are defined like [[functions|Functions]] but they do not support the expression syntax (`fun (a, b) -> a + b`).
 
 ```
 seq oneToTen() {
