@@ -11,4 +11,4 @@ The following operators are available, in order of precedence:
 | Conditional And | `&&`                                                    |
 | Conditional Or  | <code>&#124;&#124;</code>                               |
 | Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
-| Assign          | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, <code>&#124;></code> |
+| Assign          | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, [[<code>&#124;></code>|Sequences#pipelining]] |
