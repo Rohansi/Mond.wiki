@@ -6,6 +6,7 @@
   * [[Conditionals]]
   * [[Loops]]
   * [[Functions]]
+  * [[Globals]]
   * [[Sequences]]
   * [[List Comprehension]]
 * [[Types]]
@@ -16,3 +17,5 @@
 **Embedding**
 * [[Basic Usage]]
 * [[Cross language Calls]]
+
+**[[Using the REPL]]**
