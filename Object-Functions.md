@@ -58,4 +58,4 @@ Returns the current [[prototype|Prototypes]] for the object.
 
 `prototype(value: any)`
 
-Sets the object's [[prototype|Prototypes]]. `value` should be an object, null, or undefined. null terminates the prototype chain while undefined will restore the default prototype.
+Sets the object's [[prototype|Prototypes]]. `value` should be an `object`, `null`, or `undefined`. `null` terminates the prototype chain while `undefined` will restore the default prototype.
