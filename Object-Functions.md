@@ -11,8 +11,6 @@
 
 **Note**: The functions that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
 
-**Note**: None of these functions take the `prototype` value into consideration.
-
 ### add
 `add(key, value): object`
 
