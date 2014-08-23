@@ -14,8 +14,8 @@
   * [[Array|Array Methods]]
   * [[Object|Object Methods]]
 
+**[[Using the REPL]]**
+
 **Embedding**
 * [[Basic Usage]]
 * [[Cross language Calls]]
-
-**[[Using the REPL]]**
