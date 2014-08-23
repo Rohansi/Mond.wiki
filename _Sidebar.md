@@ -7,13 +7,13 @@
   * [[Loops]]
   * [[Functions]]
   * [[Globals]]
-  * [[Prototypes]]
   * [[Sequences]]
   * [[List Comprehension]]
 * [[Types]]
   * [[String|String Functions]]
   * [[Array|Array Functions]]
   * [[Object|Object Functions]]
+* [[Prototypes]]
 
 **[[Using the REPL]]**
 
