@@ -1,7 +1,6 @@
 [[Home]]
 
 **Language Reference**
-* [[REPL]]
 * [[Syntax]]
   * [[Operators]]
   * [[Conditionals]]
