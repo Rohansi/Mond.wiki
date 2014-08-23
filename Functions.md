@@ -20,6 +20,8 @@ var add = fun (a, b) -> a + b;
 fun add(a, b) -> a + b;
 ```
 
+Functions have access to all variables visible to their scope, even when called from different scopes (see [closures](http://en.wikipedia.org/wiki/Closure_(computer_programming))).
+
 ### Argument Lists
 Sometimes you may want to create functions which accept a variable length of arguments. This can be done by prefixing the last argument with `...`. When the function is called, that argument will be an array of the values after the normal arguments.
 ```
