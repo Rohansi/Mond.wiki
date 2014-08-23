@@ -10,9 +10,9 @@
   * [[Sequences]]
   * [[List Comprehension]]
 * [[Types]]
-  * [[String|String Methods]]
-  * [[Array|Array Methods]]
-  * [[Object|Object Methods]]
+  * [[String|String Functions]]
+  * [[Array|Array Functions]]
+  * [[Object|Object Functions]]
 
 **[[Using the REPL]]**
 
