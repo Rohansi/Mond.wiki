@@ -24,6 +24,6 @@ fun Class() {
     return this;
 }
 
-var class = Class();
-return class.getNumber();
+var instance = Class();
+return instance.getNumber();
 ```
