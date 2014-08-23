@@ -7,6 +7,7 @@
   * [[Loops]]
   * [[Functions]]
   * [[Globals]]
+  * [[Prototypes]]
   * [[Sequences]]
   * [[List Comprehension]]
 * [[Types]]
