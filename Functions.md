@@ -33,3 +33,6 @@ fun add(a, b, ...nums) {
     return sum;
 }
 ```
+
+### Tail Calls
+Mond supports basic [tail call](http://en.wikipedia.org/wiki/Tail_call) optimization on named functions.
