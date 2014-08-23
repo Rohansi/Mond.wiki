@@ -6,7 +6,7 @@
 * [Keywords](#keywords)
 
 ### Scope
-Mond uses block-level lexical scoping for named functions and variables declared with `var`. Undefined variables can optionally implicitly resolve to a [[global|Globals]].
+Mond uses block-level lexical scoping for named functions and variables declared with `var`.
 
 ```
 var a = 1;
