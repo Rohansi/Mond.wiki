@@ -1,4 +1,4 @@
-`string` values have the following methods defined.
+`string` values have the following functions defined.
 * [charAt](#charat)
 * [contains](#contains)
 * [endsWith](#endswith)
