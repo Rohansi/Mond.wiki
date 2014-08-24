@@ -3,7 +3,7 @@ You can determine the type of a value by calling `getType` on it. It will return
 | Type      | Description                                                        |
 | --------- | ------------------------------------------------------------------ |
 | number    | 64-bit floating point value |
-| string    | text |
+| string    | UTF-16 text |
 | bool      | `true` or `false` |
 | object    | an associative array |
 | array     | an array of values |
