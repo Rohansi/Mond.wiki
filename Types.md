@@ -9,4 +9,4 @@ You can determine the type of a value by calling `getType` on it. It will return
 | array     | an array of values |
 | null      | `null`, used to represent no value |
 | undefined | `undefined`, used to represent a missing property |
-| closure   | a function reference |
+| function  | a function reference |
