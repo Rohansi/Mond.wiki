@@ -12,3 +12,11 @@ The following operators are available, in order of precedence:
 | Conditional Or  | <code>&#124;&#124;</code>                               |
 | Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
 | Assign          | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, [[<code>&#124;></code>|Sequences#pipelining]] |
+
+### Equality
+These are the rules the equality operators (`==`, `!=`) follow. 
+
+1. Values of different types will never be equal.
+2. `number` and `string` types of the same value will always be equal.
+3. `object`, `array`, and `function` types will only be equal if they refer to the same instance, not value.
+4. `true`, `false`, `null`, and `undefined` are only equal with themselves.
