@@ -80,7 +80,7 @@ Special characters can be included in strings by using escape sequences. To use 
 
 ### Constants
 The following constants can be referenced from scripts:
-* `global`
+* [[<code>global</code>|Globals]]
 * `undefined`
 * `null`
 * `true`
