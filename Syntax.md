@@ -1,3 +1,4 @@
+* [Comments](#comments)
 * [Scope](#scope)
 * [Object Initializer](#object-initializer)
 * [Array Initializer](#array-initializer)
