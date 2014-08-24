@@ -5,6 +5,34 @@
 * [Constants](#constants)
 * [Keywords](#keywords)
 
+### Comments
+Comments can be included in code in two ways.
+
+Prefixing text with `//` will tell the compiler to ignore the rest of the line:
+```
+// this is ignored
+var a = 1; // this text is also ignored (but not the var!)
+```
+
+Block comments can span multiple lines and are created by surrounding text with `/*` and `*/`.
+```
+/* this is a ignored
+var a = 0; still ignored
+the line below isn't ignored */
+var a = 0; 
+```
+
+These can also be used to create a comment in the middle of a line.
+```
+var a /* declare a */ = 0;
+```
+
+Block comments also support nesting.
+```
+/* the following line is ignored
+var a /* declare a */ = 0; */
+```
+
 ### Scope
 Mond uses block-level lexical scoping for named functions and variables declared with `var`.
 
@@ -17,11 +45,11 @@ var a = 1;
     var b = 2;
     print(b); // prints 2
 
-    //var a = 5; // can't have an overlap, will error
+    //var a = 5; // 'a' is already defined, will error
 }
 
 print(a); // prints 1
-//print(b); // undefined, will error
+//print(b); // 'b' is not defined, will error
 ```
 
 ### Object Initializer
