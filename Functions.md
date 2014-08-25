@@ -14,6 +14,8 @@ var add = fun (a, b) {
 
 ```
 var add = fun (a, b) -> a + b;
+// or
+var add = (a, b) -> a + b;
 ```
 
 ```
