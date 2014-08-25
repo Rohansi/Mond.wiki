@@ -30,9 +30,9 @@ while (e.moveNext()) {
 ### Pipelining
 Sequence operations can be combined by passing the result of one operation to another. Normally this would require expressions to be written like this:
 ```
-toArray(where(range(0, 1000), fun (x) -> x % 5 == 0));
+toArray(where(range(0, 1000), x -> x % 5 == 0));
 ```
 but that quickly turns messy. The pipeline operator (`|>`) fixes this. It takes the expression on the left and inserts it into the function call on the right, meaning we can do this instead:
 ```
-range(0, 1000) |> where(fun (x) -> x % 5 == 0) |> toArray();
+range(0, 1000) |> where(x -> x % 5 == 0) |> toArray();
 ```
