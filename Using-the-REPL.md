@@ -4,5 +4,5 @@ There are a few important things to know when using the REPL:
 * Semicolons are still required (might change in the future)
 * You can display values by returning them
 * You can prefix lines with `=` to return a value
-* All declarations that aren't in a `fun` or `seq` will be put into the global object
+* All declarations that aren't in a `fun` or `seq` will be put into the global object (including `const`)
 * Undefined variables will resolve to values in the global object
