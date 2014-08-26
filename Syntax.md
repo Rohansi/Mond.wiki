@@ -1,3 +1,4 @@
+* [Variables](#variables)
 * [Comments](#comments)
 * [Scope](#scope)
 * [Object Initializer](#object-initializer)
@@ -5,6 +6,22 @@
 * [Escape Sequences](#escape-sequences)
 * [Constants](#constants)
 * [Keywords](#keywords)
+
+### Variables
+Variables can defined with the `var` statement.
+```
+var a;
+```
+
+You can initialize variables with a value in the statement as well.
+```
+var a = 123;
+```
+
+Multiple variables can be defined in a single statement.
+```
+var a = 123, b;
+```
 
 ### Comments
 Comments can be included in code in two ways.
@@ -80,6 +97,8 @@ Special characters can be included in strings by using escape sequences. To use 
 | `t`        | Tab                                           |
 
 ### Constants
+Constants can be defined exactly like [[<code>var</code>|Syntax#variables]] but they use the `const` keyword instead of `var`.
+
 The following constants can be referenced from scripts:
 * [[<code>global</code>|Globals]]
 * `undefined`
@@ -92,6 +111,7 @@ The following constants can be referenced from scripts:
 ### Keywords
 Keywords are reserved words that can not be used as identifiers. Mond reserves the following as keywords:
 * `var`
+* `const`
 * `fun`
 * `return`
 * `seq`
