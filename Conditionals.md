@@ -4,6 +4,17 @@
 * [Ternary (<code>?:</code>)](#ternary)
 
 ### Evaluation
+Conditionals operate on bool values, but other values can implicitly convert to a bool value. The following table shows how this conversion takes place.
+
+| Type      | Converts To                       |
+| --------- | ----------------------------------|
+| number    | `true` if not `0`                 |
+| string    | `true`                            |
+| object    | `true`                            |
+| array     | `true`                            |
+| null      | `false`                           |
+| undefined | `false`                           |
+| function  | `true`                            |
 
 ### if
 ```
