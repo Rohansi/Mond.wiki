@@ -6,10 +6,10 @@ The following operators are available, in order of precedence:
 | Prefix          | `-x`, `!x`, `++x`, `--x`                                |
 | Multiplication  | `*`, `/`, `%`                                           |
 | Addition        | `+`, `-`                                                |
-| Relational      | [[<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>|Operators#relational]] |
-| Equality        | [[<code>==</code>, <code>!=</code>|Operators#equality]] |
-| Conditional And | [[<code>&&</code>|Operators#conditional-andor]]         |
-| Conditional Or  | [[<code>&#124;&#124;</code>|Operators#conditional-andor]] |
+| Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational) |
+| Equality        | [<code>==</code>, <code>!=</code>](#equality)           |
+| Conditional And | [<code>&&</code>](#conditional-andor)                   |
+| Conditional Or  | [<code>&#124;&#124;</code>](#conditional-andor)         |
 | Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
 | Assign          | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, [[<code>&#124;></code>|Sequences#pipelining]] |
 
