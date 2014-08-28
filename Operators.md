@@ -6,7 +6,7 @@ The following operators are available, in order of precedence:
 | Prefix          | `-x`, `!x`, `++x`, `--x`                                |
 | Multiplication  | `*`, `/`, `%`                                           |
 | Addition        | `+`, `-`                                                |
-| Relational      | `>`, `>=`, `<`, `<=`                                    |
+| Relational      | [[<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>|Operators#relational]] |
 | Equality        | [[<code>==</code>, <code>!=</code>|Operators#equality]] |
 | Conditional And | [[<code>&&</code>|Operators#conditional-andor]]         |
 | Conditional Or  | [[<code>&#124;&#124;</code>|Operators#conditional-andor]] |
