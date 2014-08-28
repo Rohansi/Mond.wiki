@@ -3,7 +3,7 @@
 * [Scope](#scope)
 * [Object Initializer](#object-initializer)
 * [Array Initializer](#array-initializer)
-* [Escape Sequences](#escape-sequences)
+* [String Escape Sequences](#string-escape-sequences)
 * [Constants](#constants)
 * [Keywords](#keywords)
 
@@ -84,17 +84,21 @@ var array = [1, 2, 3];
 print(array[1]); // prints 2
 ```
 
-### Escape Sequences
+### String Escape Sequences
 Special characters can be included in strings by using escape sequences. To use an escape sequence, prefix the Format string from the following table with `\`.
 
-| Format     | Output                                        |
-| ---------- | --------------------------------------------- |
-| `\`        | `\`                                           |
-| `"`        | `"`                                           |
-| `'`        | `'`                                           |
-| `r`        | Carriage Return (CR, part of Windows newline) |
-| `n`        | Line Feed (LF, newline)                       |
-| `t`        | Tab                                           |
+| Format     | Output                                               |
+| ---------- | ---------------------------------------------------- |
+| `\`        | `\`                                                  |
+| `/`        | `/`                                                  |
+| `"`        | `"`                                                  |
+| `'`        | `'`                                                  |
+| `b`        | Backspace                                            |
+| `f`        | [Form Feed](http://en.wikipedia.org/wiki/Page_break) |
+| `n`        | Newline                                              |
+| `r`        | Carriage Return                                      |
+| `t`        | Horizontal Tab                                       |
+| `uXXXX`    | Unicode character from hexadecimal value `XXXX`      |
 
 ### Constants
 Constants can be defined exactly like [[<code>var</code>|Syntax#variables]] but they use the `const` keyword instead of `var`.
