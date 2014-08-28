@@ -8,7 +8,7 @@ Conditionals operate on bool values, but other values can implicitly convert to 
 
 | Type      | Converts To                       |
 | --------- | ----------------------------------|
-| number    | `true` if not `0`                 |
+| number    | `true` if not `0` and not `NaN`   |
 | string    | `true`                            |
 | object    | `true`                            |
 | array     | `true`                            |
