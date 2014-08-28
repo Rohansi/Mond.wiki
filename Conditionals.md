@@ -1,6 +1,9 @@
+* [Evaluation](#evaluation)
 * [if](#if)
 * [switch](#switch)
 * [Ternary (<code>?:</code>)](#ternary)
+
+### Evaluation
 
 ### if
 ```
