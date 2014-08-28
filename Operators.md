@@ -8,8 +8,8 @@ The following operators are available, in order of precedence:
 | Addition        | `+`, `-`                                                |
 | Relational      | `>`, `>=`, `<`, `<=`                                    |
 | Equality        | `==`, `!=`                                              |
-| Conditional And | `&&`                                                    |
-| Conditional Or  | <code>&#124;&#124;</code>                               |
+| Conditional And | [[<code>&&</code>|Operators#conditional-andor]]         |
+| Conditional Or  | [[<code>&#124;&#124;</code>|Operators#conditional-andor]] |
 | Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
 | Assign          | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, [[<code>&#124;></code>|Sequences#pipelining]] |
 
