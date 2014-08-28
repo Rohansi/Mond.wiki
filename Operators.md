@@ -7,7 +7,7 @@ The following operators are available, in order of precedence:
 | Multiplication  | `*`, `/`, `%`                                           |
 | Addition        | `+`, `-`                                                |
 | Relational      | `>`, `>=`, `<`, `<=`                                    |
-| Equality        | `==`, `!=`                                              |
+| Equality        | [[<code>==</code>, <code>!=</code>|Operators#equality]] |
 | Conditional And | [[<code>&&</code>|Operators#conditional-andor]]         |
 | Conditional Or  | [[<code>&#124;&#124;</code>|Operators#conditional-andor]] |
 | Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
