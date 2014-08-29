@@ -25,7 +25,9 @@ These are the rules the equality operators (`==`, `!=`) follow:
 The relational operators (`>`, `>=`, `<`, `<=`) can only be used on `number` and `string` values. When used on `string` values the result allows you to determine sort order.
 
 ### Conditional And/Or
-The conditional and/or operators (`&&`, `||`) test if [[values evaluate to <code>true</code>|Conditionals#evaluation]]. `&&` requires both values to evaluate to `true` while `||` only needs one value to evaluate to `true`. The result of the operation will be the last evaluated value, which doesn't need to be `true` or `false`.
+The conditional and/or operators (`&&`, `||`) test if [[values evaluate to <code>true</code>|Conditionals#evaluation]]. The result of the operation will be the last evaluated value, which doesn't need to be `true` or `false`.
+
+`&&` requires both values to evaluate to `true` while `||` only needs one value to evaluate to `true`.
 
 Both operators support [short circuiting](http://en.wikipedia.org/wiki/Short-circuit_evaluation). This means the right side of `&&` will not be evaluated if the left side evaluates to `false`, or the right side of `||` will not be evaluated if the left side evaluates to `true`.
 
