@@ -3,15 +3,19 @@ The following operators are available, in order of precedence:
 | Category        | Operators                                               |
 | --------------- | ------------------------------------------------------- |
 | Postfix         | `x.y`, `x[y]`, `x(y)`, `x++`, `x--`                     |
-| Prefix          | `-x`, `!x`, `++x`, `--x`                                |
-| Multiplication  | `*`, `/`, `%`                                           |
+| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`                          |
+| Multiplication  | `*`, `/`, `%`, `**`                                     |
 | Addition        | `+`, `-`                                                |
+| BitShift        | <code>&lt;&lt;</code>, <code>&gt;&gt;</code>            |
+| BitAnd          | `&`                                                     |
+| BitXor          | `^`                                                     |
+| BitOr           | <code>&#124;</code>                                     |
 | Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational) |
 | Equality        | [<code>==</code>, <code>!=</code>](#equality)           |
 | Conditional And | [<code>&&</code>](#conditional-andor)                   |
 | Conditional Or  | [<code>&#124;&#124;</code>](#conditional-andor)         |
 | Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
-| Assign          | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, [[<code>&#124;></code>|Sequences#pipelining]] |
+| Assign          | [<code>=</code>, <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>, <code>%=</code>, <code>**=</code>, <code>&=</code>, <code>&#124;=</code>, <code>^=</code>, <code>&lt;&lt;=</code>, <code>&gt;&gt;=</code>](#assignment-operators), [[<code>&#124;></code>|Sequences#pipelining]] |
 
 ### Equality
 These are the rules the equality operators (`==`, `!=`) follow:
@@ -41,3 +45,8 @@ fun square(num) {
 var a = square(10); // 100
 var b = square();   // 10000
 ```
+
+### Assignment Operators
+The left-hand side of an assignment operator must be one of the following: a variable name, an `x.y` expression, or an `x[y]` expression. The right-hand side must contain a value which is to be stored in the location given to the left.
+
+Combination assignment operators are provided for most operations. These operators modify the existing value instead of overwriting it. For example, `x = x + 5` could be written as `x += 5`.
