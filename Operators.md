@@ -12,6 +12,7 @@ The following operators are available, in order of precedence:
 | BitOr           | <code>&#124;</code>                                     |
 | Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational) |
 | Equality        | [<code>==</code>, <code>!=</code>](#equality)           |
+| In              | `in`                                                    |
 | Conditional And | [<code>&&</code>](#conditional-andor)                   |
 | Conditional Or  | [<code>&#124;&#124;</code>](#conditional-andor)         |
 | Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
