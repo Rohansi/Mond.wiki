@@ -10,7 +10,7 @@ The following operators are available, in order of precedence:
 | BitAnd          | `&`                                                     |
 | BitXor          | `^`                                                     |
 | BitOr           | <code>&#124;</code>                                     |
-| Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational), `in` |
+| Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational), `in`, `!in` |
 | Equality        | [<code>==</code>, <code>!=</code>](#equality)           |
 | Conditional And | [<code>&&</code>](#conditional-andor)                   |
 | Conditional Or  | [<code>&#124;&#124;</code>](#conditional-andor)         |
