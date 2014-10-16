@@ -22,6 +22,7 @@ var add = (a, b) -> a + b;
 fun add(a, b) -> a + b;
 ```
 
+### Variable Captures
 Functions have access to all variables visible to their scope, even when called from different scopes (see [closures](http://en.wikipedia.org/wiki/Closure_(computer_programming))).
 
 Creating closures in loops can lead to strange behavior as they capture frames, not scopes. All variables declared in a function will be grouped into a single frame which means closures created in a loop will access the same value. This can be avoided by forcing the creation of a new frame:
