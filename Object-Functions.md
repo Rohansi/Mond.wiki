@@ -56,6 +56,6 @@ Returns an enumerator for iterating over values defined in the object. Values wi
 
 Returns the current [[prototype|Prototypes]] for the object.
 
-`prototype(value: any)`
+`prototype(value: any): object`
 
 Sets the object's [[prototype|Prototypes]]. `value` should be an `object`, `null`, or `undefined`. `null` terminates the prototype chain while `undefined` will restore the default prototype.
