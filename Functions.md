@@ -1,4 +1,4 @@
-Functions can be defined in many ways, here are four ways to create the same function:
+Functions can be defined in many ways, here are a few ways to create the same function:
 
 ```
 fun add(a, b) {
