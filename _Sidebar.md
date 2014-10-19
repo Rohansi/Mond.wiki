@@ -14,6 +14,7 @@
   * [[Array|Array Functions]]
   * [[Object|Object Functions]]
 * [[Prototypes]]
+* [[Metamethods]]
 
 **[[Using the REPL]]**
 
