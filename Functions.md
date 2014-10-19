@@ -10,6 +10,10 @@ fun add(a, b) {
 var add = fun (a, b) {
     return a + b;
 };
+// or
+var add = (a, b) -> {
+    return a + b;
+};
 ```
 
 ```
