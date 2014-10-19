@@ -9,7 +9,7 @@
 * [getEnumerator](#getenumerator)
 * [prototype](#prototype)
 
-**Note**: The functions that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
+**Note**: Unless otherwise stated, the functions that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
 
 ### add
 `add(key, value): object`
