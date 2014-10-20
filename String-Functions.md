@@ -1,5 +1,6 @@
 `string` values have the following functions defined.
 * [charAt](#charat)
+* [charCodeAt](#charcodeat)
 * [contains](#contains)
 * [endsWith](#endswith)
 * [indexOf](#indexof)
@@ -18,7 +19,12 @@
 ### charAt
 `charAt(index: number): string`
 
-Returns the character in the string at the index.
+Returns the character from the string at index.
+
+### charCodeAt
+`charCodeAt(index: number): number`
+
+Returns the character code from the string at index.
 
 ### contains
 `contains(value: string): bool`
