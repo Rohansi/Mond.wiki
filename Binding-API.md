@@ -46,7 +46,8 @@ brian.speak(123);        // Person.speak: argument 1 must be of type string
 | `double`, `float`, `int`, `uint`, `short`, `ushort`, `sbyte`, `byte` | `number`              |
 | `string`                                                             | `string`              |
 | `MondValue`                                                          | anything              |
-| classes marked with `MondClass`                                      | `object`              |
+| classes marked with `MondClass` (arguments only)                     | `object`              |
+| `params MondValue[]`                                                 | all arguments         |
 
 The `MondState` class can also be used as a function argument.
 
