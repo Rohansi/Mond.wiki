@@ -9,7 +9,7 @@ seq oneToTen() {
 
 Values can be returned from sequences with `yield <value>`. The sequence can be terminated with `yield break`.
 
-### Consumption
+### Iteration
 Sequences can be used with the [[<code>foreach</code> loop|Loops#foreach]] or by manually calling the functions sequences define. The following are equivalent:
 
 ```
