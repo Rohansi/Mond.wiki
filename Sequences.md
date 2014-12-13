@@ -25,6 +25,7 @@ while (e.moveNext()) {
 
     print(i);
 }
+e.dispose();
 ```
 
 ### Pipelining
