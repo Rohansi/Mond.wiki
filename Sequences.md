@@ -20,8 +20,9 @@ foreach (var i in oneToTen()) {
 
 ```
 var e = oneToTen().getEnumerator();
+var i;
 while (e.moveNext()) {
-    var i = e.current;
+    i = e.current;
 
     print(i);
 }
