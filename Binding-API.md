@@ -44,14 +44,14 @@ brian.speak(123);        // Person.speak: argument 1 must be of type string
 ```
 
 ### Supported Types
-| C# Type Name                                                         | Mond Type Name        |
-|----------------------------------------------------------------------|-----------------------|
-| `bool`                                                               | `bool`                |
-| `double`, `float`, `int`, `uint`, `short`, `ushort`, `sbyte`, `byte` | `number`              |
-| `string`                                                             | `string`              |
-| `MondValue`                                                          | anything              |
-| classes marked with `MondClass` (arguments only)                     | `object`              |
-| `params MondValue[]`                                                 | all arguments         |
+| C# Type Name                                                         | Mond Type Name          |
+|----------------------------------------------------------------------|-------------------------|
+| `bool`                                                               | `bool`                  |
+| `double`, `float`, `int`, `uint`, `short`, `ushort`, `sbyte`, `byte` | `number`                |
+| `string`                                                             | `string`                |
+| `MondValue`                                                          | anything                |
+| classes marked with `MondClass` (arguments only)                     | `object`                |
+| `params MondValue[]`                                                 | the remaining arguments |
 
 The `MondState` class can also be used as a function argument.
 
