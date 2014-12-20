@@ -52,7 +52,5 @@ brian.speak(123);        // Person.speak: argument 1 must be of type string
 | `MondValue`                                                          | anything                |
 | classes marked with `MondClass` (arguments only)                     | `object`                |
 | `params MondValue[]`                                                 | the remaining arguments |
-
-The `MondState` class can also be used as a function argument.
-
-`MondValue` arguments marked with the `MondInstance` attribute will be passed the Mond `object` instance.
+| `MondState`                                                          | the state the function was called from |
+| `[MondInstance] MondValue`                                           | `object` that contained the function |
