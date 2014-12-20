@@ -1,5 +1,7 @@
 C# classes can easily be used from Mond with the Binding API. The Binding API generates functions which check the types of parameters before entering your code. If the wrong types are given, an exception will be thrown.
 
+By default the bindings are generated with expression trees. If this causes problems, an alternate function binder can be enabled by compiling Mond with `NO_EXPRESSIONS` defined.
+
 To bind the following class we must use the `MondClass`, `MondConstructor` and `MondFunction` attributes to mark things that need to be bound. `MondClass` and `MondFunction` accept an optional name parameter if the function should be exposed with a different name.
 ```csharp
 [MondClass]
