@@ -8,6 +8,7 @@
 * [length](#length)
 * [getEnumerator](#getenumerator)
 * [setPrototype](#setprototype)
+* [lock](#lock)
 
 **Note**: Unless otherwise stated, the functions that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
 
@@ -52,6 +53,11 @@ Returns the number of key-value pairs defined in the object. This does not inclu
 Returns an enumerator for iterating over values defined in the object. Values will be returned as key-value pair objects: `{ key: 'age', value: 12 }`
 
 ### setPrototype
-`prototype(value: any): object`
+`setPrototype(value: any): object`
 
 Sets the object's [[prototype|Prototypes]]. `value` should be an `object`, `null`, or `undefined`. `null` terminates the prototype chain while `undefined` will restore the default prototype.
+
+### lock
+`lock(): object`
+
+Locks the object, preventing further modifications to it.
