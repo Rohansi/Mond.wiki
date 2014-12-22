@@ -12,7 +12,7 @@
 * [[Types]]
 * [[Prototypes]]
   * [[Value|Value Functions]]
-  * [[Number|NumberFunctions]]
+  * [[Number|Number Functions]]
   * [[String|String Functions]]
   * [[Array|Array Functions]]
   * [[Object|Object Functions]]
