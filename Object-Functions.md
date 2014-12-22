@@ -9,6 +9,7 @@
 * [getEnumerator](#getenumerator)
 * [setPrototype](#setprototype)
 * [lock](#lock)
+* [setPrototypeAndLock](#setprototypeandlock)
 
 **Note**: Unless otherwise stated, the functions that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
 
@@ -61,3 +62,8 @@ Sets the object's [[prototype|Prototypes]]. `value` should be an `object`, `null
 `lock(): object`
 
 Locks the object, preventing further modifications to it.
+
+### setPrototypeAndLock
+`setPrototypeAndLock(value: any): object`
+
+Set's the object's prototype and locks the object.
