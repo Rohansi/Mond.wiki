@@ -10,10 +10,11 @@
   * [[Sequences]]
   * [[List Comprehension]]
 * [[Types]]
+* [[Prototypes]]
+  * [[Value|Value Functions]]
   * [[String|String Functions]]
   * [[Array|Array Functions]]
   * [[Object|Object Functions]]
-* [[Prototypes]]
 * [[Metamethods]]
 
 **[[Using the REPL]]**
