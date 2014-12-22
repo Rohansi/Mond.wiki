@@ -1,4 +1,4 @@
-All values will, by default, have the following functions defined.
+All values have the following functions defined.
 * [getType](#gettype)
 * [toString](#tostring)
 * [serialize](#serialize)
