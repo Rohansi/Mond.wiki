@@ -19,16 +19,16 @@ foreach (var i in oneToTen()) {
 ```
 
 ```
-var e = oneToTen().getEnumerator();
 {
+    var e = oneToTen().getEnumerator();
     var i;
     while (e.moveNext()) {
         i = e.current;
 
         print(i);
     }
+    e.dispose();
 }
-e.dispose();
 ```
 
 ### Pipelining
