@@ -20,7 +20,11 @@ var state = new MondState();
 libraryManager.Load(state, libraries =>
 {
     var consoleOutput = libraries.Get<ConsoleOutputLibrary>();
-    consoleOutput.Out = new StreamWriter("output.txt");
+
+    consoleOutput.Out = new StreamWriter("output.txt")
+    {
+        AutoFlush = true
+    };
 });
 ```
 
