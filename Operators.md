@@ -3,7 +3,7 @@ The following operators are available, in order of precedence:
 | Category        | Operators                                               |
 | --------------- | ------------------------------------------------------- |
 | Postfix         | `x.y`, `x[y]`, `x(y)`, `x++`, `x--`                     |
-| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`                          |
+| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, `...x`                  |
 | Multiplication  | `*`, `/`, `%`, `**`                                     |
 | Addition        | `+`, `-`                                                |
 | BitShift        | <code>&lt;&lt;</code>, <code>&gt;&gt;</code>            |
