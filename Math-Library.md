@@ -28,7 +28,7 @@
   * [nextDouble](#nextdouble)
 
 ## Math
-The math object contains the following functions.
+The Math object contains the following functions.
 
 ### abs
 `abs(value: number): number`
@@ -94,8 +94,10 @@ The math object contains the following functions.
 `truncate(d: number): number`
 
 ### PI
+The mathematical constant PI.
 
 ### E
+The mathematical constant E.
 
 ## Random
 `Random(): object`
