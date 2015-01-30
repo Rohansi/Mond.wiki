@@ -23,5 +23,6 @@
 **Embedding**
 * [[Basic Usage]]
 * [[Cross language Calls]]
+* [[Libraries]]
 * [[Binding API]]
 
