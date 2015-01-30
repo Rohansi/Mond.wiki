@@ -1,5 +1,6 @@
 ## Exports
 * [error](#error)
+* [try](#try)
 
 ### error
 `error(message: string)`
