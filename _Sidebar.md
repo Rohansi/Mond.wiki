@@ -20,7 +20,8 @@
 * Standard Libraries
   * [[Require|Require Library]]
   * [[Error|Error Library]]
-  * [[Console|Console Library]]
+  * [[Console Output|Console Output Library]]
+  * [[Console Input|Console Input Library]]
   * [[Math|Math Library]]
   * [[Async|Async Library]]
 
