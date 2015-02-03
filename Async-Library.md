@@ -26,13 +26,13 @@
 The Async object contains the following functions.
 
 ### start
-`start(action: function)`
+`start(enumerator: object): object`
+
+Starts running a task. Returns a task that completes when the started task completes.
+
+`start(action: function): object`
 
 Starts running a task. `action` should return an enumerator when called.
-
-`start(enumerator: object)`
-
-Starts running a task.
 
 ### run
 `run(): bool`
