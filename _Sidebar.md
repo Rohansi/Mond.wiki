@@ -23,6 +23,7 @@
   * [[Console Output|Console Output Library]]
   * [[Console Input|Console Input Library]]
   * [[Math|Math Library]]
+  * [[Random|Random Library]]
   * [[Async|Async Library]]
 
 **[[Using the REPL]]**
