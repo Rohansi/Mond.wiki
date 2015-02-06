@@ -14,6 +14,7 @@
 * [toLower](#tolower)
 * [trim](#trim)
 * [length](#length)
+* [format](#format)
 * [getEnumerator](#getenumerator)
 
 ### charAt
@@ -94,6 +95,11 @@ Returns a new string with leading and trailing whitespace characters removed.
 `length(): number`
 
 Returns the number of characters in the string.
+
+### format
+`format(...args: any): string`
+
+Formats the string with [`string.Format`](https://msdn.microsoft.com/en-us/library/b1csw23d(v=vs.110).aspx).
 
 ### getEnumerator
 `getEnumerator(): object`
