@@ -20,10 +20,11 @@
 * Standard Libraries
   * [[Require|Require Library]]
   * [[Error|Error Library]]
-  * [[Console Output|Console Output Library]]
-  * [[Console Input|Console Input Library]]
+  * [[Char|Char Library]]
   * [[Math|Math Library]]
   * [[Random|Random Library]]
+  * [[Console Output|Console Output Library]]
+  * [[Console Input|Console Input Library]]
   * [[Async|Async Library]]
 
 **[[Using the REPL]]**
