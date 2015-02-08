@@ -1,8 +1,10 @@
-Metamethods are functions that are called when performing operations on objects. They are used to implement [operator overloading](http://en.wikipedia.org/wiki/Operator_overloading).
+Metamethods are functions that are called when performing operations on objects. They are used to implement [operator overloading](http://en.wikipedia.org/wiki/Operator_overloading) but cannot override default behavior.
 
-Metamethods are not allowed to override existing behavior and will only be called for the left-most value in the operation. The object containing the metamethod (`x`) will be the first function argument and additional arguments will follow (`y`, `z`).
+Metamethods are usually called on the left-most value of the operation and will pass all relevant values to the handler (`x`, `y`, `z` in the chart).
 
-Metamethods for binary operators are a bit different. They can be called for either the left or right value, meaning the object containing the metamethod could either be `x` or `y`. If you need to know which value contains the metamethod, the third parameter (`isRight` or `z`, your choice) will be set to `false` if it's `x` or `true` if it's `y`. The metamethods that do this are marked with an asterisk (*).
+The metamethods marked with an asterisk (`*`) can be called on either `x` or `y`. If you need to know which value it was called on, a third parameter (`isRight`) will be set to `false` if it's `x` or `true` if it's `y`.
+
+**Note:** Metamethods should not be called directly. They will not work properly when the object has `this` values enabled. They might also need to run in a different state.
 
 ### Usage
 Metamethods can be set for an object by setting special indexes to the function you want it to call.
