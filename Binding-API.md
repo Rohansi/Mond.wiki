@@ -50,7 +50,7 @@ brian.speak(123);        // Person.speak: argument 1 must be of type string
 | `double`, `float`, `int`, `uint`, `short`, `ushort`, `sbyte`, `byte` | `number`                |
 | `string`                                                             | `string`                |
 | `MondValue`                                                          | anything                |
-| classes marked with `MondClass` (arguments only)                     | `object`                |
+| classes marked with `MondClass`                                      | `object`                |
 | `params MondValue[]`                                                 | the remaining arguments |
 | `MondState`                                                          | the state the function was called from |
 | `[MondInstance] MondValue`                                           | `object` that contained the function |
