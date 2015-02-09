@@ -8,7 +8,6 @@
   * [[Functions]]
   * [[Globals]]
   * [[Sequences]]
-  * [[List Comprehension]]
 * [[Types]]
 * [[Prototypes]]
   * [[Value|Value Functions]]
