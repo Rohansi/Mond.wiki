@@ -15,11 +15,11 @@ fun BaseClass() {
 // constructor function
 fun Class() {
     var base, this = {
-        getNumber: fun () -> this.add(base.number(), 5)
+        getNumber: fun () -> this.add(base.getNumber(), 5)
     };
 
     base = BaseClass();
-    this.prototype(base);
+    this.setPrototype(base);
 
     return this;
 }
