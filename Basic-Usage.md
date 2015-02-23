@@ -1,12 +1,11 @@
-In order to run Mond scripts you need two things, the virtual machine state and a compiled script.
+In order to run Mond scripts you need a state.
 ```csharp
 var state = new MondState();
-var program = MondProgram.Compile("return 1 + 1;");
 ```
 
-The program can then be loaded into the state.
+Scripts can then be run by using `state.Run`.
 ```csharp
-var result = state.Load(program);
+var result = state.Run("return 1 + 1;");
 ```
 
 All values can be converted to a string using its `Serialize` function.
@@ -18,8 +17,7 @@ Globals can be accessed with the state's indexer.
 ```csharp
 state["a"] = 10;
 
-program = MondProgram.Compile("global.b = global.a * global.a;");
-state.Load(program);
+state.Run("global.b = global.a * global.a;");
 
 Console.WriteLine(state["b"].Serialize());
 ```
