@@ -55,7 +55,7 @@ var a /* declare a */ = 0; */
 ```
 
 ### Scope
-Mond uses block-level lexical scoping for named functions and variables declared with `var`.
+Mond uses block-level lexical scoping for named functions/sequences and variables declared with `var`/`const`.
 
 ```
 var a = 1;
