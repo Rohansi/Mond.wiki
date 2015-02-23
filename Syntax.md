@@ -77,12 +77,23 @@ var obj = { a: 1, b: 2 };
 print(obj.a); // prints 1
 ```
 
+The value name can be left out if you have the value in a variable:
+```
+var x = 15, y = 25;
+var obj = { x, y };
+print(obj.y); // prints 25
+```
+
+A trailing comma is allowed if you have at least one value.
+
 ### Array Initializer
 Arrays can be created in expressions like this:
 ```
 var array = [1, 2, 3];
 print(array[1]); // prints 2
 ```
+
+A trailing comma is allowed if you have at least one value.
 
 ### String Escape Sequences
 Special characters can be included in strings by using escape sequences. To use an escape sequence, prefix the Format string from the following table with `\`.
