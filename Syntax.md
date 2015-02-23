@@ -23,6 +23,9 @@ Multiple variables can be defined in a single statement.
 var a = 123, b;
 ```
 
+Read-only variables can be defined with `const`. These must have initializers.
+`const x = 10;`
+
 ### Comments
 Comments can be included in code in two ways.
 
