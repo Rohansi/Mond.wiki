@@ -38,9 +38,12 @@ brian.speak("hi my name is " + brian.getName());
 ```
 
 If `Person.Speak` is called with the wrong arguments an exception will be thrown:
-```
-brian.speak("hi!", 123); // Person.speak: must be called with 1 argument
-brian.speak(123);        // Person.speak: argument 1 must be of type string
+```csharp
+brian.speak(123);
+/* or */ brian.speak("hi!", 123);
+
+// Person.speak: argument types do not match any available functions
+// - speak(string)
 ```
 
 ### Supported Types
