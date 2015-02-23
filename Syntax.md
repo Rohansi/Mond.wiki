@@ -132,6 +132,7 @@ Keywords are reserved words that can not be used as identifiers. Mond reserves t
 * `switch`
 * `case`
 * `default`
+* `debugger`
 * `global`
 * `undefined`
 * `null`
