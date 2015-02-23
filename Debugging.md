@@ -1,4 +1,3 @@
-### Setting Up
 Debugging can be enabled by switching your state to generate full debug information and setting the `Debugger` property.
 
 ```csharp
