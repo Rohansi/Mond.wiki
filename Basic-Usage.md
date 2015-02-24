@@ -1,4 +1,4 @@
-In order to run Mond scripts you need a state.
+In order to run Mond scripts you need to create a new state.
 ```csharp
 var state = new MondState();
 ```
