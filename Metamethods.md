@@ -40,11 +40,11 @@ cout << "hello " << "world" << endl;
 | `__mod` *      | `x % y`               |  |
 | `__pow` *      | `x ** y`              |  |
 | `__neg`        | `-x`                  |  |
-| `__and` *      | `x + y`               |  |
-| `__or` *       | `x - y`               |  |
-| `__xor` *      | `x * y`               |  |
-| `__lshift` *   | `x / y`               |  |
-| `__rshift` *   | `x % y`               |  |
+| `__and` *      | `x & y`               |  |
+| `__or` *       | `x | y`               |  |
+| `__xor` *      | `x ^ y`               |  |
+| `__lshift` *   | `x << y`              |  |
+| `__rshift` *   | `x >> y`              |  |
 | `__not`        | `~x`                  |  |
 | `__number`     | n/a                   | implicitly converting the object to a number |
 | `__bool`       | n/a                   | implciitly converting the object to a bool |
