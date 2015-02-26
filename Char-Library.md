@@ -29,7 +29,7 @@ The Char object contains the following functions.
 `toNumber(s: string, index: number = 0): number`
 
 ### fromNumber
-`fromNumber(num: number): string`
+`fromNumber(value: number): string`
 
 ### convertFromUtf32
 `convertFromUtf32(utf32: number): string`
