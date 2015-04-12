@@ -11,17 +11,15 @@
 * [lock](#lock)
 * [setPrototypeAndLock](#setprototypeandlock)
 
-**Note**: Unless otherwise stated, the functions that return `object` just return the value they acted on, not a new value. This enables calls to be chained like this: `{}.add('a', 1).add('b', 2)`
-
 ### add
-`add(key, value): object`
+`add(key, value)`
 
 Adds or overwrites a key-value pair in the object.
 
 ### clear
-`clear(): object`
+`clear()`
 
-Removes all values from the object, including any user-defined `prototype` value.
+Removes all values from the object.
 
 ### containsKey
 `containsKey(key): bool`
@@ -39,9 +37,9 @@ Returns `true` if the object contains the given value.
 Returns the value for the given key, or `undefined` if it was not found.
 
 ### remove
-`remove(key): object`
+`remove(key): bool`
 
-Removes a key from the object.
+Removes a key from the object. Returns `true` if the key was found and removed.
 
 ### length
 `length(): number`
