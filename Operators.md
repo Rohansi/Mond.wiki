@@ -3,14 +3,14 @@ The following operators are available, in order of precedence:
 | Category        | Operators                                               |
 | --------------- | ------------------------------------------------------- |
 | Postfix         | `x.y`, `x[y]`, `x(y)`, `x++`, `x--`                     |
-| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, `...x`                  |
+| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, `...x`, [[Unary UDO|Functions#user-defined-operators]] |
 | Multiplication  | `*`, `/`, `%`, `**`                                     |
 | Addition        | `+`, `-`                                                |
 | BitShift        | <code>&lt;&lt;</code>, <code>&gt;&gt;</code>            |
 | BitAnd          | `&`                                                     |
 | BitXor          | `^`                                                     |
 | BitOr           | <code>&#124;</code>                                     |
-| Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational), `in`, `!in` |
+| Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational), `in`, `!in`, [[Infix UDO|Functions#user-defined-operators]] |
 | Equality        | [<code>==</code>, <code>!=</code>](#equality)           |
 | Conditional And | [<code>&&</code>](#conditional-andor)                   |
 | Conditional Or  | [<code>&#124;&#124;</code>](#conditional-andor)         |
