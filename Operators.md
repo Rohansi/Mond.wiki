@@ -3,7 +3,7 @@ The following operators are available, in order of precedence:
 | Category        | Operators                                               |
 | --------------- | ------------------------------------------------------- |
 | Postfix         | `x.y`, `x[y]`, `x(y)`, `x++`, `x--`                     |
-| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, `...x`, [[Unary UDO|Functions#user-defined-operators]] |
+| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, [[<code>...x</code>|Functions#packing-and-unpacking]], [[Unary UDO|Functions#user-defined-operators]] |
 | Multiplication  | `*`, `/`, `%`, `**`                                     |
 | Addition        | `+`, `-`                                                |
 | BitShift        | <code>&lt;&lt;</code>, <code>&gt;&gt;</code>            |
