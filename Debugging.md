@@ -2,12 +2,12 @@ Debugging can be enabled by switching your state to generate full debug informat
 
 ```csharp
 state.Options.DebugInfo = MondDebugInfoLevel.Full;
-state.Debugger = new MondRemoteDebugger(IPAddress.Loopback, 1597);
+state.Debugger = new MondRemoteDebugger(1597);
 ```
 
 Scripts that do not have full debug information will not support debugging with `MondRemoteDebugger`.
 
-After setting the state's debugger you can run your scripts normally and open the remote debugger client. If you are debugging remotely or want to use another port you must change the remote address for the client. Open `index.htm` and change the address in `debugConfig` to your server's address.
+After setting the state's debugger you can run your scripts normally and open the remote debugger client, which should be available here: [http://localhost:1597/](http://localhost:1597/)
 
 After connecting you should see something like this:
 ![Debugger Client Layout](http://i.imgur.com/iBM46aX.png)
