@@ -38,14 +38,14 @@ fun add(a, b, ...nums) {
     return sum;
 }
 
-printLn(add(1, 2, 3, 4, 5, 6)); // 21
+printLn(add(1, 2, 3, 4, 5, 6));
 ```
 
 Calling a function with a variable length of arguments can be done by prefixing the argument with `...`. Unlike packing, unpacking can be done on any (or all) arguments.
 ```
 var setA = [1, 2, 3];
 var setB = [4, 5, 6];
-printLn(add(...setA, ...setB)); // 21
+printLn(add(...setA, ...setB));
 ```
 
 ### Tail Calls
