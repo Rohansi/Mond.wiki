@@ -27,8 +27,8 @@ var add = (a, b) -> a + b;
 ### Variable Captures
 Functions have access to all variables visible to their scope, even when called from different scopes (see [closures](http://en.wikipedia.org/wiki/Closure_(computer_programming))).
 
-### Argument Lists
-Sometimes you may want to create functions which accept a variable length of arguments. This can be done by prefixing the last argument with `...`. When the function is called, that argument will be an array of the values after the normal arguments.
+### Packing and Unpacking
+Sometimes functions need to accept a variable length of arguments. This can be done by prefixing the last argument with `...`. When the function is called, that argument will be an array of the values after the normal arguments.
 ```
 fun add(a, b, ...nums) {
     var sum = a + b;
@@ -37,6 +37,15 @@ fun add(a, b, ...nums) {
     }
     return sum;
 }
+
+printLn(add(1, 2, 3, 4, 5, 6)); // 21
+```
+
+Calling a function with a variable length of arguments can be done by prefixing the argument with `...`. Unlike packing, unpacking can be done on any (or all) arguments.
+```
+var setA = [1, 2, 3];
+var setB = [4, 5, 6];
+printLn(add(...setA, ...setB)); // 21
 ```
 
 ### Tail Calls
