@@ -1,9 +1,11 @@
-Functions can be defined in many ways, here are a few ways to create the same function:
+Functions can be defined in many ways, they are used here to create similar functions:
 
 ```
 fun add(a, b) {
     return a + b;
 }
+// or
+fun add(a, b) -> a + b;
 ```
 
 ```
@@ -20,10 +22,6 @@ var add = (a, b) -> {
 var add = fun (a, b) -> a + b;
 // or
 var add = (a, b) -> a + b;
-```
-
-```
-fun add(a, b) -> a + b;
 ```
 
 ### Variable Captures
@@ -43,3 +41,27 @@ fun add(a, b, ...nums) {
 
 ### Tail Calls
 Mond supports basic [tail call](http://en.wikipedia.org/wiki/Tail_call) optimization on named functions.
+
+```
+fun loop(i) {
+    if (i == 0)
+        return 'done';
+
+    return loop(i - 1);
+}
+
+printLn(loop(10000));
+```
+
+### User-defined Operators
+Functions and sequences can be used as custom operators by changing their name to a valid operator and surrounding it in parenthesis:
+```
+fun (<>)(x, y) -> x != y;
+printLn(1 <> 2);
+```
+
+These functions must be declared in the top-level scope and exist globally.
+
+Names must not conflict with builtin operators and must consist of any combination of these characters: `. = + - * / % & | ^ ~ < > ! ?`
+
+They must have one or two arguments and neither of them can be packed (`...`).
