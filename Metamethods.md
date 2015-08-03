@@ -46,7 +46,7 @@ cout << "hello " << "world" << endl;
 | `__lshift` *   | `x << y`              |  |
 | `__rshift` *   | `x >> y`              |  |
 | `__not`        | `~x`                  |  |
-| `__number`     | n/a                   | implicitly converting the object to a number |
-| `__bool`       | n/a                   | implciitly converting the object to a bool |
-| `__string`     | n/a                   | implicitly or explicitly converting the object to a string |
-| `__serialize`  | n/a                   | the object is being serialized, does not need to return a string |
+| `__number`     | n/a                   | implicitly converting the object to a number (passes instance) |
+| `__bool`       | n/a                   | implciitly converting the object to a bool (passes instance) |
+| `__string`     | n/a                   | implicitly or explicitly converting the object to a string (passes instance) |
+| `__serialize`  | n/a                   | the object is being serialized, does not need to return a string (passes instance) |
