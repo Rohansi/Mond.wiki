@@ -8,7 +8,7 @@ There are a few important things to know when using the REPL:
 * Undefined variables will resolve to values in the global object
 
 ### Usage
-Syntax highlighting can be enabled by passing `-c` to it.
+Syntax highlighting can be disabled by passing `--no-color` to it. The debugger can be enabled on port 1597 by passing `--debug`.
 
 Script files can be run by passing the filename to it:
 ```
