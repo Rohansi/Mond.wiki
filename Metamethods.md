@@ -32,7 +32,7 @@ cout << "hello " << "world" << endl;
 | `__call`       | `x(...y)`             | attempting to call the object |
 | `__eq`         | `x == y`              | checking if the object is equal to another value |
 | `__gt`         | `x > y`               | checking if the object is greater than another value, other operations are combinations of `__eq` and `__gt` |
-| `__in`         | `x in y`              |  |
+| `__in`         | `y in x`              |  |
 | `__add` *      | `x + y`               |  |
 | `__sub` *      | `x - y`               |  |
 | `__mul` *      | `x * y`               |  |
