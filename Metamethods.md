@@ -41,7 +41,7 @@ cout << "hello " << "world" << endl;
 | `__pow` *      | `x ** y`              |  |
 | `__neg`        | `-x`                  |  |
 | `__and` *      | `x & y`               |  |
-| `__or` *       | `x | y`               |  |
+| `__or` *       | `x \| y`              |  |
 | `__xor` *      | `x ^ y`               |  |
 | `__lshift` *   | `x << y`              |  |
 | `__rshift` *   | `x >> y`              |  |
