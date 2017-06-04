@@ -28,7 +28,7 @@ class Person
 
 The `MondClassBinder.Bind` function generates the bindings for classes. It returns the constructor function but can also return the prototype object for the class as well.
 ```csharp
-state["Person"] = MondClassBinder.Bind<Person>();
+state["Person"] = MondClassBinder.Bind<Person>(state);
 ```
 
 That's all you need to do to bind a simple class. It can now be used from Mond like this:
