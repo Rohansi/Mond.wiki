@@ -9,7 +9,7 @@ Metamethods can be set for an object by setting special indexes to the function 
 ```
 const endl = {};
 const cout = {
-    __lshift: fun (left, right, isRight) {
+    __lshift: fun (left, right) {
         if (right == endl)
             printLn();
         else
