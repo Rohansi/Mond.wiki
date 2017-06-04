@@ -71,6 +71,6 @@ printLn(1 <> 2);
 
 These functions must be declared in the top-level scope and exist globally.
 
-Names must not conflict with builtin operators and must consist of any combination of these characters: `. = + - * / % & | ^ ~ < > ! ?`
+Names must not conflict with builtin operators and must consist of any combination of these characters: `. = + - * / % & | ^ ~ < > ! ? @ # $ \`
 
 They must have one or two arguments and neither of them can be packed (`...`).
