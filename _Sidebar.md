@@ -8,6 +8,7 @@
   * [[Functions]]
   * [[Globals]]
   * [[Sequences]]
+  * [[Decorators]]
 * [[Types]]
 * [[Prototypes]]
   * [[Value|Value Functions]]
