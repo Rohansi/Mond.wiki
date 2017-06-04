@@ -29,3 +29,5 @@ Decorators can be applied to any named function or sequence. Multiple decorators
 @x.y(z)
 fun add(a, b) -> a + b;
 ```
+
+The first argument passed to a decorator is always the function being decorated. When multiple decorators are used the second decorator will be passed the function that the first returned, the third will be passed what the second returned, and so on.
