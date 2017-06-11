@@ -1,6 +1,6 @@
 Metamethods are functions that are called when performing operations on objects. They are used to implement [operator overloading](http://en.wikipedia.org/wiki/Operator_overloading) but cannot override default behavior.
 
-Metamethods are always called on the left-most value of the operation and will pass all relevant values to the handler (`x`, `y`, `z` in the table).
+Metamethods are always called on the `x` value of the operation and will pass all relevant values to the handler (`x`, `y`, `z`, `w` in the table).
 
 **Note:** Metamethods should not be called directly. They will not work properly when the object has `this` values enabled.
 
@@ -26,7 +26,7 @@ cout << "hello " << "world" << endl;
 | Name           | Operation             | Called when... |
 |----------------|-----------------------|----------------|
 | `__get`        | `x.y`, `x[y]`         | attempting to get a value that does not exist in the object |
-| `__set`        | `x.y = z`, `x[y] = z` | attempting to set a value that does not exist in the object |
+| `__set`        | `x.y = z`, `x[y] = z` | attempting to set a value that does not exist in the object, should return the value |
 | `__call`       | `x(...y)`             | attempting to call the object |
 | `__eq`         | `x == y`              | checking if the object is equal to another value |
 | `__gt`         | `x > y`               | checking if the object is greater than another value, other operations are combinations of `__eq` and `__gt` |
@@ -44,7 +44,8 @@ cout << "hello " << "world" << endl;
 | `__lshift`     | `x << y`              |  |
 | `__rshift`     | `x >> y`              |  |
 | `__not`        | `~x`                  |  |
-| `__number`     | n/a                   | implicitly converting the object to a number (passes instance) |
-| `__bool`       | n/a                   | implciitly converting the object to a bool (passes instance) |
-| `__string`     | n/a                   | implicitly or explicitly converting the object to a string (passes instance) |
-| `__serialize`  | n/a                   | the object is being serialized, does not need to return a string (passes instance) |
+| `__slice`      | `x[y:z:w]`            |  |
+| `__number`     | n/a                   | implicitly converting the object to a number (passes `x`) |
+| `__bool`       | n/a                   | implicitly converting the object to a bool (passes `x`) |
+| `__string`     | n/a                   | implicitly or explicitly converting the object to a string (passes `x`) |
+| `__serialize`  | n/a                   | the object is being serialized, does not need to return a string (passes `x`) |
