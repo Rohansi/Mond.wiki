@@ -29,7 +29,7 @@ These are the rules the equality operators (`==`, `!=`) follow:
 ### Relational
 The relational operators (`>`, `>=`, `<`, `<=`) can only be used on `number` and `string` values. When used on `string` values the result allows you to determine sort order.
 
-The `__eq` and `__gt` metamethods allow the relational operators to be used on `object`s.
+The `__eq` and `__gt` metamethods allow the relational operators to be used on `object` values.
 
 ### Conditional And/Or
 The conditional and/or operators (`&&`, `||`) test if [[values evaluate to <code>true</code>|Conditionals#evaluation]]. The result of the operation will be the last evaluated value, which doesn't need to be `true` or `false`.
