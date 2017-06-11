@@ -44,7 +44,7 @@ cout << "hello " << "world" << endl;
 | `__lshift`     | `x << y`              |  |
 | `__rshift`     | `x >> y`              |  |
 | `__not`        | `~x`                  |  |
-| `__slice`      | `x[y:z:w]`            |  |
+| `__slice`      | `x[y:z:w]`            | missing values for `y`, `z` and `w` will be `undefined` |
 | `__number`     | n/a                   | implicitly converting the object to a number (passes `x`) |
 | `__bool`       | n/a                   | implicitly converting the object to a bool (passes `x`) |
 | `__string`     | n/a                   | implicitly or explicitly converting the object to a string (passes `x`) |
