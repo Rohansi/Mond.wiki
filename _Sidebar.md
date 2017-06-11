@@ -26,6 +26,7 @@
   * [[Random|Random Library]]
   * [[Console Output|Console Output Library]]
   * [[Console Input|Console Input Library]]
+  * [[Json|Json Library]]
   * [[Async|Async Library]]
 
 **[[Using the REPL]]**
