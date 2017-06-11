@@ -7,6 +7,7 @@
   * [[Loops]]
   * [[Functions]]
   * [[Globals]]
+  * [[Slicing]]
   * [[Sequences]]
   * [[Decorators]]
 * [[Types]]
