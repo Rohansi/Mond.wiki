@@ -20,13 +20,16 @@ The following operators are available, in order of precedence:
 ### Equality
 These are the rules the equality operators (`==`, `!=`) follow:
 
-1. Values of different types will never be equal.
-2. `number` and `string` types of the same value will always be equal.
-3. `object`, `array`, and `function` types will only be equal if they refer to the same instance, not value.
-4. `true`, `false`, `null`, and `undefined` are only equal with themselves.
+1. `object` will use the `__eq` [[metamethod|Metamethods]] to compare if defined.
+2. Values of different types will never be equal.
+3. `number` and `string` types of the same value will always be equal.
+4. `object`, `array`, and `function` types will only be equal if they refer to the same instance, not value.
+5. `true`, `false`, `null`, and `undefined` are only equal with themselves.
 
 ### Relational
 The relational operators (`>`, `>=`, `<`, `<=`) can only be used on `number` and `string` values. When used on `string` values the result allows you to determine sort order.
+
+The `__eq` and `__gt` metamethods allow the relational operators to be used on `object`s.
 
 ### Conditional And/Or
 The conditional and/or operators (`&&`, `||`) test if [[values evaluate to <code>true</code>|Conditionals#evaluation]]. The result of the operation will be the last evaluated value, which doesn't need to be `true` or `false`.
