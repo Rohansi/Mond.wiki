@@ -7,6 +7,8 @@
 * [lastIndexOf](#lastindexof)
 * [remove](#remove)
 * [removeAt](#removeat)
+* [sort](#sort)
+* [sortDescending](#sortdescending)
 * [length](#length)
 * [getEnumerator](#getenumerator)
 
@@ -49,6 +51,20 @@ Removes the first occurrence of the item from the array. Returns `true` if an it
 `removeAt(index: number)`
 
 Removes the item at the given index from the array.
+
+### sort
+`sort()`
+
+`sort(index: number, count: number)`
+
+In-place sorts the contents of the array in ascending order.
+
+### sortDescending
+`sortDescending()`
+
+`sortDescending(index: number, count: number)`
+
+In-place sorts the contents of the array in descending order.
 
 ### length
 `length(): number`
