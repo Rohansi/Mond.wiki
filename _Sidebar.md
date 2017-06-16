@@ -17,6 +17,7 @@
   * [[String|String Functions]]
   * [[Array|Array Functions]]
   * [[Object|Object Functions]]
+  * [[Function|Function Functions]]
 * [[Metamethods]]
 * Standard Libraries
   * [[Require|Require Library]]
