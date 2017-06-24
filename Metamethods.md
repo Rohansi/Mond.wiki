@@ -49,3 +49,4 @@ cout << "hello " << "world" << endl;
 | `__bool`       | n/a                   | implicitly converting the object to a bool (passes `x`) |
 | `__string`     | n/a                   | implicitly or explicitly converting the object to a string (passes `x`) |
 | `__serialize`  | n/a                   | the object is being serialized, does not need to return a string (passes `x`) |
+| `__hash`       | n/a                   | the object is being used as a key in another object |
