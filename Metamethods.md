@@ -28,8 +28,11 @@ cout << "hello " << "world" << endl;
 | `__get`        | `x.y`, `x[y]`         | attempting to get a value that does not exist in the object |
 | `__set`        | `x.y = z`, `x[y] = z` | attempting to set a value that does not exist in the object, should return the value |
 | `__call`       | `x(...y)`             | attempting to call the object |
-| `__eq`         | `x == y`              | checking if the object is equal to another value |
-| `__gt`         | `x > y`               | checking if the object is greater than another value, other operations are combinations of `__eq` and `__gt` |
+| `__eq`         | `x == y`              | checking if the object is equal to another value, `!=` negates the result of this |
+| `__gt`         | `x > y`               |  |
+| `__gte`        | `x >= y`              |  |
+| `__lt`         | `x < y`               |  |
+| `__lte`        | `x <= y`              |  |
 | `__in`         | `y in x`              | **note:** called on `x` |
 | `__add`        | `x + y`               |  |
 | `__sub`        | `x - y`               |  |
