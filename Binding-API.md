@@ -18,7 +18,7 @@ class Person
         Name = name;
     }
 
-    [MondFunction("speak")]
+    [MondFunction]
     public void Speak(string words)
     {
         Console.WriteLine("{0} says: {1}", Name, words);
