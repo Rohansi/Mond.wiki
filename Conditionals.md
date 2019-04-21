@@ -10,7 +10,7 @@ Conditionals operate on `bool` values, but other values can implicitly convert t
 | --------- | ----------------------------------|
 | number    | `true` if not `NaN`               |
 | string    | `true`                            |
-| object    | return value of [[__bool\|Metamethods]] or `true` if not defined |
+| object    | return value of [[<code>__bool</code>|Metamethods]] or `true` if not defined |
 | array     | `true`                            |
 | null      | `false`                           |
 | undefined | `false`                           |
