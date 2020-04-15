@@ -3,7 +3,7 @@ Functions matching the `MondFunction` delegate can implicitly cast to `MondValue
 
 ```csharp
 var state = new MondState();
-state["add"] = new MondFunction((_, args) => args[0] + args[1]);
+state["add"] = MondValue.Function((_, args) => args[0] + args[1]);
 
 var result = state.Run("return global.add(1, 1);");
 ```
