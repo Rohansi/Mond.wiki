@@ -36,5 +36,6 @@
 * [[Basic Usage]]
 * [[Cross language Calls]]
 * [[Libraries]]
+  * [[Custom Libraries]]
 * [[Binding API]]
 * [[Debugging]]
