@@ -4,7 +4,10 @@ By default the bindings are generated with expression trees. If this causes prob
 
 ### Example
 
-To bind the following class we must use the `MondClass`, `MondConstructor` and `MondFunction` attributes to mark things that need to be bound. `MondClass` and `MondFunction` accept an optional name parameter if the function should be exposed with a different name.
+To bind the following class we must use the `MondModule`, `MondClass`, `MondConstructor` and `MondFunction` attributes to mark things that need to be bound. `MondModule`, `MondClass`, and `MondFunction` accept an optional name parameter if the function should be exposed with a different name.
+
+You should use `MondModule` for static classes like `System.Math`.
+
 ```csharp
 [MondClass]
 class Person
