@@ -3,19 +3,19 @@ The following operators are available, in order of precedence:
 | Category        | Operators                                               |
 | --------------- | ------------------------------------------------------- |
 | Postfix         | [<code>x.y</code>, <code>x[y]</code>](#indexing), `x(y)`, `x++`, `x--`, [<code>x[y:z:w]</code>](Slicing) |
-| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, [[<code>...x</code>|Functions#packing-and-unpacking]], [[Unary UDO|Functions#user-defined-operators]] |
+| Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, [<code>...x</code>](Functions#packing-and-unpacking), [Unary UDO](Functions#user-defined-operators) |
 | Multiplication  | `*`, `/`, `%`, `**`                                     |
 | Addition        | `+`, `-`                                                |
 | BitShift        | <code>&lt;&lt;</code>, <code>&gt;&gt;</code>            |
 | BitAnd          | `&`                                                     |
 | BitXor          | `^`                                                     |
 | BitOr           | <code>&#124;</code>                                     |
-| Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational), `in`, `!in`, [[Infix UDO|Functions#user-defined-operators]] |
+| Relational      | [<code>&gt;</code>, <code>&gt;=</code>, <code>&lt;</code>, <code>&lt;=</code>](#relational), `in`, `!in`, [Infix UDO](Functions#user-defined-operators) |
 | Equality        | [<code>==</code>, <code>!=</code>](#equality)           |
 | Conditional And | [<code>&&</code>](#conditional-andor)                   |
 | Conditional Or  | [<code>&#124;&#124;</code>](#conditional-andor)         |
-| Ternary         | [[<code>?:</code>|Conditionals#ternary]]                |
-| Assign          | [<code>=</code>, <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>, <code>%=</code>, <code>**=</code>, <code>&=</code>, <code>&#124;=</code>, <code>^=</code>, <code>&lt;&lt;=</code>, <code>&gt;&gt;=</code>](#assignment-operators), [[<code>&#124;></code>|Sequences#pipelining]] |
+| Ternary         | [<code>?:</code>](Conditionals#ternary)                 |
+| Assign          | [<code>=</code>, <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>, <code>%=</code>, <code>**=</code>, <code>&=</code>, <code>&#124;=</code>, <code>^=</code>, <code>&lt;&lt;=</code>, <code>&gt;&gt;=</code>](#assignment-operators), [<code>&#124;></code>](Sequences#pipelining) |
 
 ### Indexing
 Indexing is used to access a value contained in another value or its [[prototype|Prototypes]]. Indexing an `array` value with a number will access the value at the given index, negative indices will count from the last value. 
