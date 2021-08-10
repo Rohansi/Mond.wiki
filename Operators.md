@@ -2,7 +2,7 @@ The following operators are available, in order of precedence:
 
 | Category        | Operators                                               |
 | --------------- | ------------------------------------------------------- |
-| Postfix         | [<code>x.y</code>, <code>x[y]</code>](#indexing), `x(y)`, `x++`, `x--`, [[<code>x[y:z:w]</code>|Slicing]] |
+| Postfix         | [<code>x.y</code>, <code>x[y]</code>](#indexing), `x(y)`, `x++`, `x--`, [<code>x[y:z:w]</code>](Slicing) |
 | Prefix          | `-x`, `!x`, `++x`, `--x`, `~x`, [[<code>...x</code>|Functions#packing-and-unpacking]], [[Unary UDO|Functions#user-defined-operators]] |
 | Multiplication  | `*`, `/`, `%`, `**`                                     |
 | Addition        | `+`, `-`                                                |
