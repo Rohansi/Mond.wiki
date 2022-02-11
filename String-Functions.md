@@ -6,6 +6,7 @@
 * [indexOf](#indexof)
 * [insert](#insert)
 * [lastIndexOf](#lastindexof)
+* [normalize](#normalize)
 * [replace](#replace)
 * [split](#split)
 * [startsWith](#startswith)
@@ -51,6 +52,11 @@ Returns a new string with the value inserted at the given index.
 `lastIndexOf(value: string): number`
 
 Returns the index of the last occurrence of the value in the string, or -1 if it was not found.
+
+### normalize
+`normalize(): string`
+
+Returns a new instance of the string in Unicode normalization form C.
 
 ### replace
 `replace(oldValue: string, newValue: string): string`
