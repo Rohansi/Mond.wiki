@@ -6,13 +6,16 @@
   * [atan](#atan)
   * [atan2](#atan2)
   * [ceiling](#ceiling)
+  * [clamp](#clamp)
   * [cos](#cos)
   * [cosh](#cosh)
   * [exp](#exp)
   * [floor](#floor)
   * [log](#log)
+  * [log10](#log10)
   * [max](#max)
   * [min](#min)
+  * [pow](#pow)
   * [round](#round)
   * [sign](#sign)
   * [sin](#sin)
@@ -45,6 +48,9 @@ The Math object contains the following functions.
 ### ceiling
 `ceiling(d: number): number`
 
+### clamp
+`clamp(value: number, min: number, max: number): number`
+
 ### cos
 `cos(d: number): number`
 
@@ -59,12 +65,19 @@ The Math object contains the following functions.
 
 ### log
 `log(d: number): number`
+`log(d: number, b: number): number`
+
+### log10
+`log10(d: number): number`
 
 ### max
 `max(x: number, y: number): number`
 
 ### min
 `min(x: number, y: number): number`
+
+### pow
+`pow(x: number, y: number): number`
 
 ### round
 `round(d: number): number`
