@@ -5,7 +5,7 @@ var state = new MondState
 {
     Libraries = new MondLibraryManager
     {
-        new ConsoleOutputLibraries()
+        new ConsoleOutputLibrary()
     }
 };
 ```
