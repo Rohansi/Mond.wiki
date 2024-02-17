@@ -1,16 +1,16 @@
 C# classes can easily be used from Mond with the Binding API. The Binding API generates functions which check the types of parameters before entering your code. If the wrong types are given, an exception will be thrown.
 
-By default the bindings are generated with expression trees. If this causes problems, an alternate function binder can be enabled by compiling Mond with `NO_EXPRESSIONS` defined.
+Automatic binding uses compile-time source generation so it requires the `Mond.SourceGenerator` NuGet package to be installed in the project(s) the classes you want to bind are in.
 
 ### Example
 
-To bind the following class we must use the `MondModule`, `MondClass`, `MondConstructor` and `MondFunction` attributes to mark things that need to be bound. `MondModule`, `MondClass`, and `MondFunction` accept an optional name parameter if the function should be exposed with a different name.
+To bind the following class we must use the `MondModule`, `MondClass`, `MondConstructor`, and `MondFunction` attributes to mark things that need to be bound. `MondModule`, `MondClass`, and `MondFunction` accept an optional name parameter if the function should be exposed with a different name.
 
 You should use `MondModule` for static classes like `System.Math`.
 
 ```csharp
 [MondClass]
-class Person
+partial class Person // needs to be partial
 {
     [MondFunction] // will bind as getName()
     public string Name { get; private set; }
@@ -29,14 +29,20 @@ class Person
 }
 ```
 
-The `MondClassBinder.Bind` function generates the bindings for classes. It returns the constructor function but can also return the prototype object for the class as well.
+`Mond.SourceGenerator` will automatically generate the bindings for you in the background so all you need to do is add it to your `MondState` like this:
 ```csharp
-state["Person"] = MondClassBinder.Bind<Person>(state);
+var state = new MondState
+{
+    Libraries = new MondLibraryManager
+    {
+        new Person.Library(), // this nested class is your auto-generated Mond library
+    }
+};
 ```
 
 That's all you need to do to bind a simple class. It can now be used from Mond like this:
 ```
-var brian = global.Person("Brian");
+var brian = Person("Brian");
 brian.speak("hi my name is " + brian.getName());
 ```
 
