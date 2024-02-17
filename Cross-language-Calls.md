@@ -1,5 +1,5 @@
-### Mond calling C# #
-Functions matching the `MondFunction` delegate can implicitly cast to `MondValue` for use in scripts.
+### Mond calling C#
+In most cases it is preferable to use [[automatic binding|Automatic-Binding]] to expose C# code to Mond but it can be done manually as well. Functions matching the `MondFunction` delegate can implicitly cast to `MondValue` for use in Mond scripts.
 
 ```csharp
 var state = new MondState();
