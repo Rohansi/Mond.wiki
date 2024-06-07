@@ -22,6 +22,7 @@
 * Standard Libraries
   * [[Require|Require Library]]
   * [[Error|Error Library]]
+  * [[Parsing|Parse Library]]
   * [[Char|Char Library]]
   * [[Math|Math Library]]
   * [[Random|Random Library]]
