@@ -21,3 +21,18 @@ state.Run("global.b = global.a * global.a;");
 
 Console.WriteLine(state["b"].Serialize());
 ```
+
+## Caching scripts
+If you are expecting to run the same script source code multiple times then it is best to compile the script before you run it in `MondState` instance(s). This can significantly improve performance by skipping parsing and compiling for subsequent runs.
+
+```csharp
+var program = MondProgram.Compile("return 1 + 1;");
+```
+
+The `MondProgram` instance can then be loaded into any `MondState` as many times as you need to run it.
+
+```csharp
+var result = state.Load(program);
+```
+
+The `MondProgram` instances can also be saved to disk if you plan on distributing scripts and want to improve load times and/or not distribute your script source code.
