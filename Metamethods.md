@@ -2,7 +2,7 @@ Metamethods are functions that are called when performing operations on objects.
 
 Metamethods are always called on the `x` value of the operation and will pass all relevant values to the handler (`x`, `y`, `z`, `w` in the table).
 
-**Note:** Metamethods should not be called directly. They will not work properly when the object has `this` values enabled.
+[[Proxy|Proxy Library]] objects may also be of interest as they allow intercepting reads and writes to values of an object.
 
 ### Usage
 Metamethods can be set for an object by setting special indexes to the function you want it to call.
@@ -25,8 +25,6 @@ cout << "hello " << "world" << endl;
 ### List of Metamethods
 | Name           | Operation             | Called when... |
 |----------------|-----------------------|----------------|
-| `__get`        | `x.y`, `x[y]`         | attempting to get a value that does not exist in the object |
-| `__set`        | `x.y = z`, `x[y] = z` | attempting to set a value that does not exist in the object, should return the value |
 | `__call`       | `x(...y)`             | attempting to call the object |
 | `__eq`         | `x == y`              | checking if the object is equal to another value, `!=` negates the result of this |
 | `__gt`         | `x > y`               |  |
