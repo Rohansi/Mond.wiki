@@ -21,6 +21,7 @@
 * [[Metamethods]]
 * Standard Libraries
   * [[Require|Require Library]]
+  * [[Proxy|Proxy Library]]
   * [[Error|Error Library]]
   * [[Parsing|Parse Library]]
   * [[Char|Char Library]]
