@@ -1,4 +1,4 @@
-Code can be split across multiple files (modules) for better organization and reuse. The [[Require|Require Library]] core library must be included to use modules.
+Code can be split across multiple files (modules) for better organization and reuse. The [[Require|Require Library]] core library must be included to use modules. Note that modules can be loaded from non-filesystem sources by [[configuring the Require Library|Require Library#Configuration]].
 
 File `main.mnd`:
 ```
