@@ -10,6 +10,7 @@
   * [[Slicing]]
   * [[Sequences]]
   * [[Decorators]]
+  * [[Modules]]
 * [[Types]]
 * [[Prototypes]]
   * [[Value|Value Functions]]
